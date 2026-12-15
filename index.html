@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPLAY pitch</title>
+<meta name="claude:search" content="A clickable pitch deck for REPLAY, a purified recycled water brand, with appendix slides on personas, marketing assets, the guerrilla court campaign, launch timing and trust. Photo-led editorial slides in cobalt, chalk and asphalt with an animated Instagram zoom and an embedded reel. Like an ad agency pitch or Pecha Kucha deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:oklch(52% 0.26 266);--volt:oklch(95% 0.21 118);--asph:oklch(17% 0.015 262);--chalk:oklch(95.5% 0.012 90);--ink:oklch(19% 0.02 262);--mute:rgb(20 24 32 / .55);--rule:rgb(20 24 32 / .16);--hd:'Barlow Condensed',system-ui,sans-serif;--bd:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{height:100dvh;background:#000;overflow:hidden;font-family:var(--bd);color:#fff}
+#stage{transform-origin:0 0;position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:var(--asph)}
+.s{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s;overflow:hidden}
+.s.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+h1,h2{font-family:var(--hd);font-weight:700;line-height:.92;letter-spacing:-.01em}
+.meta{position:absolute;left:96px;right:96px;top:56px;display:flex;justify-content:space-between;font:500 20px/1 var(--bd);opacity:.6;z-index:2}
+img,video{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<style>
+.s0{background:#fff;display:grid;place-items:center}
+.s0 img{width:1100px}
+</style>
+<section class="s s0" data-notes="We're REPLAY,">
+  <img src="a/logo.png" alt="REPLAY">
+</section>
+
+<style>
+.s1 .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.s1 .shade{position:absolute;left:0;top:0;bottom:0;width:1100px;background:linear-gradient(in oklch to right,rgb(10 12 20 / .82),rgb(10 12 20 / 0))}
+.s1 .tx{position:absolute;left:96px;bottom:110px;width:900px}
+.s1 h1{font-size:150px}
+.s1 p{font-size:40px;line-height:1.25;margin-top:28px;opacity:.9;max-width:720px}
+</style>
+<section class="s s1" data-notes="and our billboard caught the attention of Mike:">
+  <img class="pic" src="a/billboard.jpg" alt="REPLAY billboard on Sunset at dusk">
+  
+  
+  
+</section>
+
+<style>
+.s2 .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.s2 .tag{position:absolute;right:96px;bottom:96px;text-align:right}
+.s2 h1{font-size:220px}
+</style>
+<section class="s s2" data-notes="a 50-year-old dad waiting for the motivation to get back into sports,">
+  <img class="pic" src="a/mike.jpg" alt="Mike, 50, at a neighborhood court">
+  <div class="tag"><h1>Mike, 50.</h1></div>
+</section>
+<style>
+.s2y .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 10%}
+.s2y .tag{position:absolute;right:96px;bottom:80px;text-align:right}
+.s2y h1{font-size:150px}
+</style>
+<section class="s s2y" data-notes="who used to live for the game.">
+  <img class="pic" src="a/mike_young.jpg" alt="Mike playing high school basketball in 1993">
+  <div class="tag"><h1>Mike, 1993.</h1></div>
+</section>
+
+<style>
+.s3{background:var(--asph)}
+.cam{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+.phone{position:absolute;left:180px;top:10px;width:524px;height:1060px;border-radius:78px;background:#0b0b0d;padding:22px;box-shadow:0 0 0 2px rgb(255 255 255 / .1)}
+.scr{width:480px;height:1016px;border-radius:58px;background:#fff;color:#111;overflow:hidden;font-family:-apple-system,system-ui,sans-serif}
+.ig-top{padding:56px 22px 0;display:grid;grid-template-columns:96px 1fr;gap:6px 18px;align-items:center}
+.av{width:96px;height:96px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font:700 italic 60px/1 var(--hd);color:var(--volt)}
+.ig-top b{font-size:22px}.ig-top small{display:block;font-size:15px;margin-top:6px;color:#333}
+.bio{grid-column:1/-1;font-size:15px;line-height:1.4;margin-top:12px}
+.hl{display:flex;gap:22px;padding:18px 22px 16px}
+.hl div{text-align:center;font-size:10px;font-weight:700}
+.hl i{display:block;width:64px;height:64px;border-radius:50%;background:var(--blue);outline:2px solid #ddd;outline-offset:2px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(3,158px);gap:3px}
+.grid img{width:158px;height:197.5px;object-fit:cover}
+.s3 #pop{position:absolute;opacity:0;object-fit:cover;border-radius:6px;z-index:3;pointer-events:none}
+.s3 .cap{position:absolute;left:880px;top:380px;transition:opacity .4s}
+.s3 .cap h1{font-size:140px}.s3 .cap p{font:500 40px/1 var(--bd);opacity:.6;margin-top:30px}
+.s3.zoom .cap{opacity:0}
+</style>
+<section class="s s3" data-notes="So he found our Instagram. It's simple. REPLAY: a reclaimed water brand built on the idea that it's never too late to get back in the game. We highlight athletes who got a second shot, while also fueling those still on the court. (Click to move through posts.)">
+  <div class="cam" id="cam">
+    <div class="phone"><div class="scr">
+      <div class="ig-top"><div class="av">R</div><div><b>drink_replay</b><small>48 posts · 24.6K followers · 312 following</small></div>
+        <div class="bio">Purified recycled water. 💧<br>L.A. loves a comeback. We bottled one.<br>BACK IN PLAY.</div></div>
+      <div class="hl"><div><i></i>CAMPAIGN</div><div><i></i>ATHLETES</div><div><i></i>THE BOTTLE</div><div><i></i>START HERE</div></div>
+      <div class="grid" id="grid"></div>
+    </div></div>
+  </div>
+  <div class="cap"><h1>So he found<br>our Instagram.</h1><p>@drink_replay</p></div>
+</section>
+
+<style>
+.s4{background:var(--asph)}
+.s4 .ph{position:absolute;top:0;height:1080px;object-fit:cover;transition:all .8s cubic-bezier(.65,0,.25,1)}
+.s4 .b4{left:0;width:960px}
+.s4 .a4{right:0;width:960px;clip-path:inset(0 0 0 100%)}
+.s4.ph2 .a4{clip-path:inset(0 0 0 0)}
+.s4 .lab{position:absolute;bottom:56px;font:500 24px/1 var(--bd);opacity:.85;z-index:2}
+.s4 .lb{left:96px}.s4 .la{left:1056px;opacity:0;transition:opacity .4s .4s}
+.s4.ph2 .la{opacity:.85}
+.s4 .t1,.s4 .t2{position:absolute;left:1056px;bottom:120px;z-index:2;transition:opacity .4s}
+.s4 .t1 h1,.s4 .t2 h1{font-size:200px}.s4 .t1 p{font-size:34px;opacity:.6;margin-top:24px;max-width:700px}
+.s4 .t2{opacity:0;transition:opacity .4s .5s}
+.s4.ph2 .t1{opacity:0}.s4.ph2 .t2{opacity:1}
+.s4 .top{position:absolute;inset:auto 0 0 960px;height:520px;background:linear-gradient(in oklch,rgb(10 12 20 / 0),rgb(10 12 20 / .75));z-index:1;opacity:0;transition:opacity .5s .3s}.s4.ph2 .top{opacity:1}
+</style>
+<section class="s s4" data-notes="But don't just take our word for it. Come find us as we revamp courts near you, (click once to reveal the after)">
+  <img class="ph b4" src="a/before.jpg" alt="Worn beach court">
+  <img class="ph a4" src="a/after.jpg" alt="Restored court with REPLAY fountain">
+  <div class="top"></div>
+  <div class="t1"><h1>Courts<br>wear out.</h1></div>
+  <div class="t2"><h1>We bring<br>them back.</h1></div>
+  
+</section>
+
+<style>
+.s5{background:var(--blue)}
+.s5 .tx{position:absolute;z-index:2;left:96px;top:0;bottom:0;width:1080px;display:flex;flex-direction:column;justify-content:center}
+.s5 h1{font-size:210px}
+.s5 p{font-size:40px;margin-top:36px;opacity:.85}
+.s5 .logo{position:absolute;left:96px;bottom:80px;width:300px}
+.s5 .bt5{position:absolute;right:150px;bottom:40px;height:960px;clip-path:inset(0 0 2% 0);z-index:1}
+.s5 .flr2{position:absolute;right:560px;bottom:12px;width:520px;height:60px;border-radius:50%;background:radial-gradient(in oklch,rgb(0 0 40 / .5),rgb(0 0 40 / 0) 70%);z-index:0}
+.s5 .flr{position:absolute;right:120px;bottom:40px;width:560px;height:60px;border-radius:50%;background:radial-gradient(in oklch,rgb(0 0 40 / .45),rgb(0 0 40 / 0) 70%);z-index:0}
+.s5 .ip{position:absolute;z-index:2;right:600px;bottom:40px;width:430px;height:880px;transform:rotate(7deg);transform-origin:100% 100%;border-radius:84px;background:oklch(40% 0.03 230);padding:12px;box-shadow:inset 0 0 0 3px rgb(255 255 255 / .18),0 30px 40px rgb(0 0 40 / .3)}
+.s5 .ip .in{position:relative;width:100%;height:100%;border-radius:72px;background:#000;padding:10px;overflow:hidden}
+.s5 .ip .sc{position:relative;width:100%;height:100%;border-radius:62px;overflow:hidden;background:#000;font-family:-apple-system,system-ui,sans-serif;color:#fff}
+.s5 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s5 .isl{position:absolute;left:50%;top:14px;width:132px;height:38px;margin-left:-66px;border-radius:20px;background:#000;z-index:3}
+.s5 .sb{position:absolute;left:0;right:0;top:22px;padding:0 36px 0 44px;display:flex;justify-content:space-between;align-items:center;font-size:19px;font-weight:600;z-index:2}
+.s5 .bt{display:flex;gap:6px;align-items:center}.s5 .bt svg{width:20px}.s5 .bt i{font-style:normal;font-size:13px;background:#fff;color:#000;border-radius:5px;padding:1px 6px}
+.s5 .hd{position:absolute;left:22px;right:22px;top:78px;display:flex;align-items:center;gap:24px;font-size:27px;font-weight:700;z-index:2}
+.s5 .hd .pl{font-size:38px;font-weight:300;margin-right:14px}.s5 .hd .fr{opacity:.55}
+.s5 .gtop{position:absolute;inset:0 0 auto 0;height:170px;background:linear-gradient(in oklch,rgb(0 0 0 / .35),rgb(0 0 0 / 0));z-index:1}
+.s5 .acts{position:absolute;right:14px;bottom:150px;display:grid;gap:18px;justify-items:center;z-index:2;font-size:14px;font-weight:600}
+.s5 .acts svg{width:31px;height:31px;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 4px}
+.s5 .who{position:absolute;left:20px;right:84px;bottom:132px;z-index:2;font-size:16px;line-height:1.35}
+.s5 .who b{display:flex;align-items:center;gap:10px;font-size:17px;margin-bottom:10px}
+.s5 .who b i{width:38px;height:38px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font:700 italic 22px/1 var(--hd);color:var(--volt)}
+.s5 .who b em{font-style:normal;border:1.5px solid rgb(255 255 255 / .7);border-radius:8px;padding:3px 10px;font-size:14px}
+.s5 .grad{position:absolute;inset:auto 0 0 0;height:420px;background:linear-gradient(in oklch,rgb(0 0 0 / 0),rgb(0 0 0 / .55));z-index:1}
+.s5 .prog{position:absolute;left:20px;right:20px;bottom:110px;height:3px;background:rgb(255 255 255 / .35);border-radius:2px;z-index:2}
+.s5 .prog span{display:block;height:100%;width:0;background:#fff;border-radius:2px}
+.s5 .nav{position:absolute;left:14px;right:14px;bottom:16px;height:74px;border-radius:40px;background:rgb(60 50 40 / .55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgb(255 255 255 / .12);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:2;padding:0 6px}
+.s5 .nav>div{display:grid;place-items:center;height:62px;border-radius:32px}
+.s5 .nav .cur{background:rgb(255 255 255 / .18)}
+.s5 .nav svg{width:30px;height:30px;stroke:#fff;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.s5 .nav .me{width:32px;height:32px;border-radius:50%;background:linear-gradient(in oklch,oklch(70% .12 60),oklch(45% .08 260))}
+.s5 .badge{position:absolute;right:170px;top:170px;width:220px;height:220px;border-radius:56px;background:#fff;display:grid;place-items:center;transform:rotate(8deg);box-shadow:0 30px 60px rgb(0 0 40 / .35);z-index:4}
+.s5 .badge img{width:176px}
+</style>
+<section class="s s5" data-notes="and take your first sip for free! (Hold here for the panel.)">
+  <div class="tx"><h1>Your first<br>sip is<br>on us.</h1></div>
+  <img class="logo" src="a/logo_w.png" alt="REPLAY">
+  <div class="flr"></div><div class="flr2"></div><img class="bt5" src="a/endless.png" alt="REPLAY bottle">
+  <div class="ip"><div class="in"><div class="sc">
+    <video id="reel" src="a/reel.mp4" playsinline preload="auto"></video>
+    <div class="isl"></div><div class="sb"><span>4:40</span><span class="bt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 18.5a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM6.3 13.2a8 8 0 0 1 11.4 0l-1.5 1.5a5.9 5.9 0 0 0-8.4 0zM2.8 9.7a13 13 0 0 1 18.4 0l-1.5 1.5a10.9 10.9 0 0 0-15.4 0z"/></svg><i>51</i></span></div>
+    <div class="hd"><span class="pl">+</span><b>Reels</b><span class="fr">Friends</span></div><div class="grad"></div><div class="gtop"></div>
+    <div class="acts"><div><svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7.5-4.6-9.6-9.2A5.3 5.3 0 0 1 12 5.6a5.3 5.3 0 0 1 9.6 5.7c-2.1 4.6-9.6 9.2-9.6 9.2z"/></svg>2,418</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3z"/></svg>186</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M17 2.5l3.5 3.5L17 9.5M20.5 6H8a4.5 4.5 0 0 0-4.5 4.5V12M7 21.5L3.5 18 7 14.5M3.5 18H16a4.5 4.5 0 0 0 4.5-4.5V12"/></svg>241</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M21.5 3 3 9.6l7.4 3.6m11.1-10.2L14.4 21l-4-7.8m11.1-10.2-11.1 10.2"/></svg>1,032</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M18.5 21 12 16l-6.5 5V4.5a1.5 1.5 0 0 1 1.5-1.5h10a1.5 1.5 0 0 1 1.5 1.5z"/></svg>507</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M6 9h12M6 15h9"/></svg></div></div>
+    <div class="who"><b><i>R</i>drink_replay <em>Follow</em></b>We asked kids about their new court 🏀💧 #BackInPlay ...</div>
+    <div class="prog"><span></span></div>
+    <div class="nav"><div><svg viewBox="0 0 24 24" fill="none"><path d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></svg></div><div class="cur"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="#fff"/><path d="M10 8.5v7l6-3.5z" fill="#000"/></svg></div><div><svg viewBox="0 0 24 24" fill="none"><path d="M21.5 3 3 9.6l7.4 3.6m11.1-10.2L14.4 21l-4-7.8m11.1-10.2-11.1 10.2"/></svg></div><div><svg viewBox="0 0 24 24" fill="none"><path d="M10.5 3.5a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20.5 20.5l-5-5"/></svg></div><div><span class="me"></span></div></div>
+  </div></div></div>
+</section>
+
+<!-- APPENDIX -->
+<style>
+.ap{background:var(--chalk);color:var(--ink);padding:150px 96px 96px}
+.ap .meta{color:var(--ink)}
+.ap h2{font-size:96px;max-width:1400px;margin-bottom:64px}
+.ap p,.ap li,.ap dd{font-size:24px;line-height:1.45}
+.cols{display:grid;gap:56px}
+.col{border-top:2px solid var(--ink);padding-top:22px}
+.col h3{font:700 44px/1 var(--hd);margin-bottom:6px}
+.col .sub{font-size:22px;color:var(--mute);margin-bottom:24px}
+.col dl{display:grid;grid-template-columns:170px 1fr;gap:12px 16px}
+.col dt{font-size:20px;color:var(--mute);padding-top:3px}
+.col dd{margin:0}
+.ap .note{position:absolute;left:96px;bottom:48px;font-size:18px;color:var(--mute)}
+.ap .logo{position:absolute;right:96px;bottom:44px;width:140px}
+</style>
+
+<style>
+.a0{background:var(--asph);padding:0 96px;display:flex;flex-direction:column;justify-content:center}
+.a0 h1{font-size:200px}
+.a0 ol{margin-top:56px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgb(255 255 255 / .25)}
+.a0 li{padding-top:20px;font-size:28px}
+.a0 li span{display:block;font-size:20px;opacity:.5;margin-bottom:8px}
+</style>
+<section class="s a0" data-notes="Appendix. Use these for the panel Q&A.">
+  <div class="meta"><span>REPLAY</span><span>Appendix</span></div>
+  <h1>Appendix</h1>
+  <ol><li><span>A</span>Personas</li><li><span>B</span>Marketing assets</li><li><span>C</span>Guerrilla approach</li><li><span>D</span>Placement and launch</li><li><span>E</span>Trust</li></ol>
+</section>
+
+<style>
+.pers2{gap:72px}
+.pers2 .col{border-top:0;padding-top:0}
+.pers2 img{height:240px;width:auto;margin-bottom:10px;display:block}
+.pers2 h3{font-size:62px}
+.pers2 .sub{font-size:25px;margin-bottom:22px}
+.pers2 dl{grid-template-columns:190px 1fr;gap:16px 20px}
+.pers2 dt{font-size:24px}
+.pers2 dd{font-size:26px;line-height:1.35}
+</style>
+<style>
+.demo{gap:72px;height:640px}
+.demo .col{border-top:2px solid var(--ink);padding-top:18px;display:flex;flex-direction:column}
+.demo .seg{font-size:22px;color:var(--blue);font-weight:600;margin-bottom:8px}
+.demo h3{font-size:58px;margin-bottom:20px}
+.demo dl{grid-template-columns:120px 1fr;gap:10px 18px}
+.demo dt{font-size:21px}
+.demo dd{font-size:23px;line-height:1.35}
+.demo .meet{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:auto;border-top:1px solid var(--rule);padding-top:16px}
+.demo .meet img{height:190px;width:auto;margin-bottom:-16px}
+.demo .meet b{display:block;font:700 30px/1 var(--hd);margin-bottom:6px}
+.demo .meet span{font-size:20px;line-height:1.35;color:var(--mute)}
+</style>
+<section class="s ap" data-notes="Two demographics, each with a persona. The older crowd needs convincing; the younger crowd is our proof.">
+  <div class="meta"><span>A · Demographics</span><span>Appendix</span></div>
+  <h2 style="margin-bottom:40px">Two generations, one court.</h2>
+  <div class="cols demo" style="grid-template-columns:1fr 1fr">
+    <div class="col">
+      <div class="seg">Older demographic · ages 35–60</div><h3>The comeback crowd</h3>
+      <dl><dt>Who</dt><dd>Parents and working adults across L.A. County, middle and working income. Many played sports when they were younger.</dd>
+      <dt>Habits</dt><dd>Commute by car, buy bottled water by the case, scroll Instagram and Facebook.</dd>
+      <dt>Barrier</dt><dd>Hear "toilet to tap" and tune out. They need proof, not promises.</dd>
+      <dt>Reach</dt><dd>Billboards on the commute, LA Magazine, @drink_replay.</dd></dl>
+      <div class="meet"><img src="a/mike_face_cut.png" alt=""><div><b>Meet Mike, 50</b><span>Inglewood dad of two. Played varsity hoops, hasn't touched a ball in 20 years and wants a reason to start again.</span></div></div>
+    </div>
+    <div class="col">
+      <div class="seg">Younger demographic · ages 10–24</div><h3>The court kids</h3>
+      <dl><dt>Who</dt><dd>Students and young adults in every neighborhood, from Mar Vista to Boyle Heights. Often price-sensitive.</dd>
+      <dt>Habits</dt><dd>At public courts and parks after school, carry reusable bottles, live on TikTok and Reels.</dd>
+      <dt>Barrier</dt><dd>Barely any. They drink whatever is cold and free, and they shape what their families buy.</dd>
+      <dt>Reach</dt><dd>Courtside REPLAY fountains, Reels and TikTok, Athlete of the Month.</dd></dl>
+      <div class="meet"><img src="a/jayden_cut.png" alt=""><div><b>Meet Jayden, 12</b><span>Mar Vista 7th grader. At the court every day after school.</span></div></div>
+    </div>
+  </div>
+  <div class="note">Fictional personas, student concept</div><img class="logo" src="a/logo.png" alt="">
+</section>
+
+<style>
+.assets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px}
+.as img,.as video{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--blue)}
+.as img.c{object-fit:contain;padding:16px}
+.as b{display:block;font:700 30px/1 var(--hd);margin:18px 0 8px}
+.as span{font-size:19px;line-height:1.4;display:block;color:var(--mute)}
+</style>
+<section class="s ap" data-notes="Every deliverable from the brief, and where each one runs.">
+  <div class="meta"><span>B · Marketing assets</span><span>Appendix</span></div>
+  <h2>Every asset, and where it runs.</h2>
+  <div class="assets">
+    <div class="as"><img class="c" src="a/endless.png" alt=""><b>Bottle and label</b><span>The Endless Lap. Its track loops back on itself, like the water.</span></div>
+    <div class="as"><img src="a/billboard.jpg" alt=""><b>Billboard</b><span>Sunset Blvd, launch month. Where Mike first sees us.</span></div>
+    <div class="as"><img src="a/p_water.jpg" alt=""><b>Print ad</b><span>"This Water Goes Again." LA Magazine and Metro bus shelters.</span></div>
+    <div class="as"><img src="a/p_missed.jpg" alt=""><b>Social ad 1</b><span>"Missed? Go Again." Pinned on Instagram, plus paid placement.</span></div>
+    <div class="as"><video src="a/reel.mp4" muted playsinline loop autoplay></video><b>Social ad 2</b><span>Kid interview Reel. Instagram Reels and TikTok, launch week.</span></div>
+    <div class="as"><img src="a/p_maya.jpg" alt=""><b>Athlete of the Month</b><span>A monthly Instagram spotlight on L.A. high school athletes.</span></div>
+  </div>
+  <img class="logo" src="a/logo.png" alt="">
+</section>
+
+<style>
+.gu{display:grid;grid-template-columns:minmax(0,1fr) 860px;gap:80px}
+.gu ol{list-style:none;padding:0;display:grid;gap:34px}
+.gu li{border-top:2px solid var(--ink);padding-top:18px;display:grid;grid-template-columns:70px 1fr}
+.gu li span{font:700 44px/1 var(--hd);color:var(--blue)}
+.gu li b{font:700 40px/1 var(--hd);display:block;margin-bottom:8px}
+.gu .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gu .pics img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.gu .where{margin-top:22px;font-size:22px;line-height:1.45;color:var(--mute)}
+.gu .where b{color:var(--ink);font-weight:600}
+</style>
+<section class="s ap" data-notes="The guerrilla approach. Overnight, unannounced. The court wakes up restored with a fountain on it. Wash water is captured by a recovery rig and sent back, so nothing is wasted.">
+  <div class="meta"><span>C · Guerrilla approach</span><span>Appendix</span></div>
+  <h2>Court Replay: one court, overnight.</h2>
+  <div class="gu">
+    <ol>
+      <li><span>1</span><div><b>Restore</b><p>A crew washes a worn public court with a water-recovery rig, so every drop is captured and sent back. Then they repaint it.</p></div></li>
+      <li><span>2</span><div><b>Restring</b><p>Shredded nets come down and new REPLAY nets go up. The old ones get recycled.</p></div></li>
+      <li><span>3</span><div><b>Refill</b><p>A REPLAY fountain appears courtside. The first sip is free. Players film it, post it and come back.</p></div></li>
+    </ol>
+    <div><div class="pics"><img src="a/before.jpg" alt="Before"><img src="a/after.jpg" alt="After"></div>
+      <p class="where"><b>Where.</b> Venice first, then Crenshaw, Boyle Heights and South L.A., one court a week. <b>Why.</b> People taste it before they have time to be grossed out, and the court is a gift that stays.</p></div>
+  </div>
+  <img class="logo" src="a/logo.png" alt="">
+</section>
+
+<style>
+.tl{list-style:none;padding:0}
+.tl li{display:grid;grid-template-columns:300px 1fr;gap:40px;border-top:1px solid var(--rule);padding:24px 0;align-items:baseline}
+.tl li:last-child{border-bottom:1px solid var(--rule)}
+.tl b{font:700 40px/1 var(--hd)}
+.tl .on b{color:var(--blue)}
+.tl .on p{color:var(--ink);font-weight:600}
+.tl p{color:var(--mute)}
+</style>
+<section class="s ap" data-notes="Timing is pegged to real milestones from the brief: LADWP's local recycling plant, LA28, and MWD's Pure Water program.">
+  <div class="meta"><span>D · Placement and launch</span><span>Appendix</span></div>
+  <h2>When it all drops.</h2>
+  <ol class="tl">
+    <li><b>Fall 2027</b><p>Tease. The Sunset billboard and LA Magazine print go up. @drink_replay starts Athlete of the Month.</p></li>
+    <li class="on"><b>End of 2027</b><p>Launch with LADWP's local recycling plant. First Court Replay overnight at Venice. The kid Reel drops the next morning.</p></li>
+    <li><b>2028</b><p>One court a week, from Crenshaw to Boyle Heights. Metro bus shelters near each court.</p></li>
+    <li><b>Summer 2028</b><p>LA28. The city's comeback story on a world stage, with fountains on courts near venues.</p></li>
+    <li><b>2032</b><p>MWD's Pure Water program reaches the region. REPLAY already made drinking it normal.</p></li>
+  </ol>
+  <img class="logo" src="a/logo.png" alt="">
+</section>
+
+<section class="s ap" data-notes="If asked about trust: these stories are real, and recycled water already irrigates L.A. parks and fields.">
+  <div class="meta"><span>E · Trust</span><span>Appendix</span></div>
+  <h2>Don't ask for trust. Hand them a cup.</h2>
+  <div class="cols" style="grid-template-columns:repeat(3,1fr)">
+    <div class="col"><h3>#FreeTheHoops</h3><p>In 2021 the city locked the Venice Beach hoops. Locals kept playing on donated portable hoops until they came back.</p></div>
+    <div class="col"><h3>Hoops taken down</h3><p>Hermosa Beach removed the backboards and rims at Clark Field. Residents started a petition in February 2026 to bring them back.</p></div>
+    <div class="col"><h3>Already here</h3><p>L.A. already uses recycled water on parks and athletic fields. Kids have been playing on it for years.</p></div>
+  </div>
+  <p style="margin-top:64px;max-width:1300px;font-size:30px;line-height:1.4">The "toilet to tap" stigma is strongest in communities that were let down by public agencies before. So we don't lead with a claim. We hand out a free cup on their own court and let the kids go first.</p>
+  <div class="note">Sources: KCRW (2021), Change.org petition (2026), LA Sanitation</div><img class="logo" src="a/logo.png" alt="">
+</section>
+
+</div>
+
+<style>
+#bar{position:fixed;left:0;bottom:0;height:3px;background:var(--volt);width:0;z-index:5;transition:width .3s}
+#notes{position:fixed;left:16px;right:16px;bottom:16px;background:rgb(0 0 0 / .82);color:#fff;font:500 20px/1.4 var(--bd);padding:16px 20px;border-radius:12px;display:none;z-index:6}
+</style>
+<div id="bar"></div><div id="notes"></div>
+<script>
+{
+const stage=document.getElementById('stage'), slides=[...document.querySelectorAll('.s')];
+const fit=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(${(innerWidth-1920*k)/2}px,${(innerHeight-1080*k)/2}px) scale(${k})`;};
+addEventListener('resize',fit);fit();
+
+const posts=['before','after','billboard','p_aaliyah','p_jordan','p_maya','p_water','p_missed','p_aotm'];
+const grid=document.getElementById('grid');
+grid.innerHTML=posts.map(p=>`<img src="a/${p}.jpg" alt="">`).join('');
+const tiles=[...grid.children], cam=document.getElementById('cam'), s3=document.querySelector('.s3');
+const seq=[6,4,5,0];
+const off=el=>{let x=0,y=0;while(el&&el!==cam){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent;}return[x,y];};
+let AC=null,sfxOn=true;
+const swooshEl=new Audio('a/swoosh.mp3?v=2');swooshEl.preload='auto';swooshEl.volume=0.8;
+const whoosh=()=>{if(!sfxOn)return;try{swooshEl.currentTime=0;swooshEl.play().catch(()=>{});}catch(e){}};
+const zoomTo=(i,snd)=>{if(snd&&i>=0)whoosh();tiles.forEach((t,j)=>t.classList.toggle('cur',j===i));
+  if(i<0){cam.style.transform='none';s3.classList.remove('zoom');return;}
+  const t=tiles[i],[x,y]=off(t);
+  if(i===0){const s=960/t.offsetWidth;cam.style.transform=`translate(${-s*x}px,${540-s*(y+t.offsetHeight/2)}px) scale(${s})`;s3.classList.add('zoom');return;}
+  const s=860/t.offsetHeight,cx=x+t.offsetWidth/2,cy=y+t.offsetHeight/2;
+  cam.style.transform=`translate(${960-s*cx}px,${540-s*cy}px) scale(${s})`;s3.classList.add('zoom');};
+
+let cur=0,step=0,lastZ=-1;
+const reel=document.getElementById('reel'),bar=document.getElementById('bar'),notes=document.getElementById('notes');
+const s4=document.querySelector('.s4');
+setInterval(()=>{const p=document.querySelector('.s5 .prog span');if(p&&reel.duration)p.style.width=(reel.currentTime/reel.duration*100)+'%';},100);
+const steps=sl=>sl===s3?seq.length:sl===s4?1:0;
+function render(){
+  const sl=slides[cur];
+  slides.forEach((s,j)=>s.classList.toggle('on',j===cur));
+  const zi=sl===s3&&step>0?seq[step-1]:-1;zoomTo(zi,zi!==lastZ);lastZ=zi;
+  s4.classList.toggle('ph2',sl===s4&&step>0);
+  if(sl.classList.contains('s5')){if(reel.paused){reel.currentTime=0;reel.muted=false;reel.play().catch(()=>{reel.muted=true;reel.play().catch(()=>{});});}}else reel.pause();
+  notes.textContent=sl.dataset.notes||'';
+  bar.style.width=(cur/(slides.length-1)*100)+'%';
+  history.replaceState(null,'',cur?'#s'+cur:location.pathname);
+}
+function next(){if(step<steps(slides[cur]))step++;else if(cur<slides.length-1){cur++;step=0;}render();}
+function prev(){if(step>0)step--;else if(cur>0){cur--;step=steps(slides[cur]);}render();}
+function go(i){cur=Math.max(0,Math.min(slides.length-1,i));step=0;render();}
+addEventListener('keydown',e=>{
+  if([' ','ArrowRight','PageDown','Enter'].includes(e.key)){e.preventDefault();next();}
+  else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev();}
+  else if(e.key==='m'||e.key==='M'){reel.muted=!reel.muted;}
+  else if(e.key==='s'||e.key==='S'){sfxOn=!sfxOn;}
+  else if(e.key==='n'||e.key==='N'){notes.style.display=notes.style.display==='block'?'none':'block';}
+  else if(e.key==='a'||e.key==='A'){go(slides.findIndex(s=>s.classList.contains('a0')));}
+  else if(e.key==='Home'){go(0);}
+});
+stage.addEventListener('click',e=>{(e.clientX<innerWidth/3?prev:next)();});
+go(+(location.hash.match(/^#s(\d+)$/)||[])[1]||0);
+}
+</script>
+</body></html>
