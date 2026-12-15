@@ -125,6 +125,11 @@ img,video{display:block}
 .s5 h1{font-size:210px}
 .s5 p{font-size:40px;margin-top:36px;opacity:.85}
 .s5 .logo{position:absolute;left:96px;bottom:80px;width:300px}
+.s5 .qr{position:absolute;inset:0;z-index:5;background:var(--blue);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
+.s5 .qr.on{opacity:1;visibility:visible;transition:opacity .6s}
+.s5 .qr img{width:300px;height:300px;background:#fff;padding:22px;border-radius:28px;box-sizing:content-box}
+.s5 .qr b{font:700 36px/1 var(--hd);color:#fff}
+.s5 .qr span{font-size:22px;color:rgb(255 255 255 / .8)}
 .s5 .bt5{position:absolute;right:150px;bottom:40px;height:960px;clip-path:inset(0 0 2% 0);z-index:1}
 .s5 .flr2{position:absolute;right:560px;bottom:12px;width:520px;height:60px;border-radius:50%;background:radial-gradient(in oklch,rgb(0 0 40 / .5),rgb(0 0 40 / 0) 70%);z-index:0}
 .s5 .flr{position:absolute;right:120px;bottom:40px;width:560px;height:60px;border-radius:50%;background:radial-gradient(in oklch,rgb(0 0 40 / .45),rgb(0 0 40 / 0) 70%);z-index:0}
@@ -161,6 +166,7 @@ img,video{display:block}
   <div class="flr"></div><div class="flr2"></div><img class="bt5" src="a/endless.png" alt="REPLAY bottle">
   <div class="ip"><div class="in"><div class="sc">
     <video id="reel" src="a/reel.mp4" playsinline preload="auto"></video>
+    <div class="qr" id="qr"><img src="a/qr.svg" alt="QR code to @drink_replay on Instagram"><b>@drink_replay</b><span>Scan to follow</span></div>
     <div class="isl"></div><div class="sb"><span>4:40</span><span class="bt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 18.5a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM6.3 13.2a8 8 0 0 1 11.4 0l-1.5 1.5a5.9 5.9 0 0 0-8.4 0zM2.8 9.7a13 13 0 0 1 18.4 0l-1.5 1.5a10.9 10.9 0 0 0-15.4 0z"/></svg><i>51</i></span></div>
     <div class="hd"><span class="pl">+</span><b>Reels</b><span class="fr">Friends</span></div><div class="grad"></div><div class="gtop"></div>
     <div class="acts"><div><svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7.5-4.6-9.6-9.2A5.3 5.3 0 0 1 12 5.6a5.3 5.3 0 0 1 9.6 5.7c-2.1 4.6-9.6 9.2-9.6 9.2z"/></svg>2,418</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3z"/></svg>186</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M17 2.5l3.5 3.5L17 9.5M20.5 6H8a4.5 4.5 0 0 0-4.5 4.5V12M7 21.5L3.5 18 7 14.5M3.5 18H16a4.5 4.5 0 0 0 4.5-4.5V12"/></svg>241</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M21.5 3 3 9.6l7.4 3.6m11.1-10.2L14.4 21l-4-7.8m11.1-10.2-11.1 10.2"/></svg>1,032</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M18.5 21 12 16l-6.5 5V4.5a1.5 1.5 0 0 1 1.5-1.5h10a1.5 1.5 0 0 1 1.5 1.5z"/></svg>507</div><div><svg viewBox="0 0 24 24" fill="none"><path d="M6 9h12M6 15h9"/></svg></div></div>
@@ -358,6 +364,7 @@ const zoomTo=(i,snd)=>{if(snd&&i>=0)whoosh();tiles.forEach((t,j)=>t.classList.to
   cam.style.transform=`translate(${960-s*cx}px,${540-s*cy}px) scale(${s})`;s3.classList.add('zoom');};
 
 let cur=0,step=0,lastZ=-1;
+document.getElementById('reel').addEventListener('ended',()=>document.getElementById('qr').classList.add('on'));
 const reel=document.getElementById('reel'),bar=document.getElementById('bar'),notes=document.getElementById('notes');
 const s4=document.querySelector('.s4');
 setInterval(()=>{const p=document.querySelector('.s5 .prog span');if(p&&reel.duration)p.style.width=(reel.currentTime/reel.duration*100)+'%';},100);
@@ -367,7 +374,8 @@ function render(){
   slides.forEach((s,j)=>s.classList.toggle('on',j===cur));
   const zi=sl===s3&&step>0?seq[step-1]:-1;zoomTo(zi,zi!==lastZ);lastZ=zi;
   s4.classList.toggle('ph2',sl===s4&&step>0);
-  if(sl.classList.contains('s5')){if(reel.paused){reel.currentTime=0;reel.muted=false;reel.play().catch(()=>{reel.muted=true;reel.play().catch(()=>{});});}}else reel.pause();
+  if(!sl.classList.contains('s5'))document.getElementById('qr').classList.remove('on');
+  if(sl.classList.contains('s5')){if(reel.paused&&!reel.ended){document.getElementById('qr').classList.remove('on');reel.currentTime=0;reel.muted=false;reel.play().catch(()=>{reel.muted=true;reel.play().catch(()=>{});});}}else reel.pause();
   notes.textContent=sl.dataset.notes||'';
   bar.style.width=(cur/(slides.length-1)*100)+'%';
   history.replaceState(null,'',cur?'#s'+cur:location.pathname);
